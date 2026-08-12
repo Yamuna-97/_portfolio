@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #fcf8ff;
+    color: #1b1b23;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Neo-Brutalist Dot Grid Texture */
+.bg-dot-grid {
+  background-image: radial-gradient(#1b1b23 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
+
+.bg-dot-grid-fine {
+  background-image: radial-gradient(circle at 2px 2px, #1b1b23 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Tactile Brutalist Interactions */
+.brutal-btn {
+  border: 3px solid #1b1b23;
+  box-shadow: 6px 6px 0px #1b1b23;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.brutal-btn:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 3px 3px 0px #1b1b23;
+}
+
+.brutal-btn:active {
+  transform: translate(6px, 6px);
+  box-shadow: 0px 0px 0px #1b1b23;
+}
+
+.brutal-card {
+  border: 3px solid #1b1b23;
+  box-shadow: 6px 6px 0px #1b1b23;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.brutal-card:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px #1b1b23;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #efecf8;
+  border-left: 2px solid #1b1b23;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4648d4;
+  border: 2px solid #1b1b23;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6063ee;
+}
+
+/* Typing & Pulse Animations */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.animate-blink {
+  animation: blink 1s infinite;
+}
