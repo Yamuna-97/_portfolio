@@ -49,7 +49,13 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
 
     const target = document.querySelector(path);
     if (target) {
-      target.scrollIntoView({ behavior: 'smooth' });
+      const headerOffset = 76;
+      const elementPosition = target.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
     }
   };
 
@@ -57,8 +63,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
     <header className="fixed top-0 left-0 w-full z-50 bg-surface border-b-[3px] border-on-surface">
       <div className="h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 flex items-center justify-between">
         {/* Brand Logo */}
-        <a 
-          href="#top" 
+        <a
+          href="#top"
           onClick={(e) => {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -78,11 +84,10 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
                 key={item.id}
                 href={item.path}
                 onClick={(e) => handleNavClick(e, item.id, item.path)}
-                className={`font-code-label text-sm uppercase px-3 py-1 border-[3px] transition-all font-semibold ${
-                  isActive
+                className={`font-code-label text-sm uppercase px-3 py-1 border-[3px] transition-all font-semibold ${isActive
                     ? 'border-on-surface bg-secondary-container text-on-surface shadow-[4px_4px_0px_#1b1b23]'
                     : 'border-transparent text-on-surface hover:border-on-surface hover:bg-surface-container-highest'
-                }`}
+                  }`}
               >
                 {item.label}
               </a>
@@ -115,11 +120,10 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
                 key={item.id}
                 href={item.path}
                 onClick={(e) => handleNavClick(e, item.id, item.path)}
-                className={`font-code-label text-sm uppercase p-3 border-[3px] border-on-surface font-semibold flex items-center justify-between ${
-                  isActive
+                className={`font-code-label text-sm uppercase p-3 border-[3px] border-on-surface font-semibold flex items-center justify-between ${isActive
                     ? 'bg-secondary-container text-on-surface shadow-[4px_4px_0px_#1b1b23]'
                     : 'bg-surface hover:bg-surface-container-highest shadow-[2px_2px_0px_#1b1b23]'
-                }`}
+                  }`}
               >
                 <span>{item.label}</span>
                 <span className="material-symbols-outlined text-base">arrow_forward</span>

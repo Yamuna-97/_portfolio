@@ -48,19 +48,23 @@ export const Hero: React.FC = () => {
           </div>
 
           {/* Action Buttons */}
-          <div className="mt-10 sm:mt-12 flex flex-wrap gap-4 sm:gap-6 items-center">
+          <div className="mt-8 sm:mt-12 flex flex-col sm:flex-row gap-3.5 sm:gap-6 items-stretch sm:items-center">
             <a 
-              href="#work"
-              className="font-code-label text-xs sm:text-sm font-bold bg-primary text-on-primary px-6 sm:px-8 py-3.5 sm:py-4 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-[3px_3px_0px_#1b1b23] active:translate-x-[6px] active:translate-y-[6px] active:shadow-none transition-all uppercase flex items-center gap-2"
+              href="/resume.pdf"
+              download="Yamuna_K_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-code-label text-xs sm:text-sm font-bold bg-primary text-on-primary px-6 sm:px-8 py-3.5 sm:py-4 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-[3px_3px_0px_#1b1b23] active:translate-x-[6px] active:translate-y-[6px] active:shadow-none transition-all uppercase flex items-center justify-center gap-2 text-center"
             >
-              [ VIEW MY WORK ]
+              <span className="material-symbols-outlined text-[18px]">download</span>
+              <span>[ DOWNLOAD RESUME ]</span>
             </a>
 
             <a 
               href="https://github.com/Yamuna-97" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="font-code-label text-xs sm:text-sm font-bold bg-surface-container-lowest text-on-surface px-6 sm:px-8 py-3.5 sm:py-4 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-[3px_3px_0px_#1b1b23] active:translate-x-[6px] active:translate-y-[6px] active:shadow-none transition-all uppercase flex items-center gap-2"
+              className="font-code-label text-xs sm:text-sm font-bold bg-surface-container-lowest text-on-surface px-6 sm:px-8 py-3.5 sm:py-4 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-[3px_3px_0px_#1b1b23] active:translate-x-[6px] active:translate-y-[6px] active:shadow-none transition-all uppercase flex items-center justify-center gap-2 text-center"
             >
               <span>[ GITHUB</span>
               <ArrowUpRight size={18} className="stroke-[2.5]" />
@@ -70,18 +74,18 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Right Column: Profile Picture Card & Interactive Badges */}
-        <div className="lg:col-span-5 relative mt-8 lg:mt-0 flex justify-center">
-          <div className="relative w-full max-w-sm sm:max-w-md">
+        <div className="lg:col-span-5 relative mt-6 lg:mt-0 flex justify-center w-full">
+          <div className="relative w-full max-w-[300px] sm:max-w-md mx-auto">
             {/* Profile Picture Card */}
-            <div className="border-[3px] border-on-surface shadow-[10px_10px_0px_#1b1b23] sm:shadow-[12px_12px_0px_#1b1b23] bg-surface-container-lowest overflow-hidden transform rotate-2 hover:rotate-0 transition-transform duration-300 relative z-10">
-              <div className="h-80 sm:h-[400px] w-full bg-surface-variant overflow-hidden">
+            <div className="border-[3px] border-on-surface shadow-[8px_8px_0px_#1b1b23] sm:shadow-[12px_12px_0px_#1b1b23] bg-surface-container-lowest overflow-hidden transform rotate-1 sm:rotate-2 hover:rotate-0 transition-transform duration-300 relative z-10">
+              <div className="h-72 sm:h-[400px] w-full bg-surface-variant overflow-hidden">
                 <img
                   src="/profile.jpg"
                   alt="Yamuna K Profile"
                   className="w-full h-full object-cover object-top filter grayscale contrast-125 hover:grayscale-0 transition-all duration-500"
                 />
               </div>
-              <div className="p-3.5 border-t-[3px] border-on-surface bg-surface-container-highest flex items-center justify-between font-code-sm text-xs font-bold text-on-surface uppercase">
+              <div className="p-3 sm:p-3.5 border-t-[3px] border-on-surface bg-surface-container-highest flex items-center justify-between font-code-sm text-xs font-bold text-on-surface uppercase">
                 <span>Yamuna K // AI &amp; DS</span>
                 <span className="flex items-center gap-1.5 text-primary">
                   <span className="w-2.5 h-2.5 bg-primary rounded-full animate-pulse" />

@@ -29,6 +29,7 @@ export const educationTimeline: EducationItem[] = [
   {
     id: "10th",
     degree: "Secondary School — 10th Standard",
+    institution: "JKKN School",
     period: "2022",
     gradeLabel: "Percentage",
     gradeValue: "93%",
@@ -38,6 +39,7 @@ export const educationTimeline: EducationItem[] = [
   {
     id: "12th",
     degree: "Higher Secondary — 12th Standard",
+    institution: "JKKN School",
     period: "2024",
     gradeLabel: "Percentage",
     gradeValue: "93.3%",
@@ -50,7 +52,7 @@ export const educationTimeline: EducationItem[] = [
     institution: "Kongu Engineering College",
     period: "2024 – 2028",
     gradeLabel: "CGPA",
-    gradeValue: "8.65",
+    gradeValue: "8.61",
     isCurrent: true,
     tag: "UNDERGRADUATE"
   }
@@ -227,7 +229,7 @@ export const projects: Project[] = [
       { name: "Tailwind CSS", variant: "neutral" }
     ],
     githubUrl: "https://github.com/Yamuna-97",
-    demoUrl: "#",
+    demoUrl: "https://expense-tracker-black-theta-23.vercel.app/",
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAViHqIlRVeyHyJN3hhVOjoku879y-OuJ43FK0R9kOtzAhtCBKk3TuOSGrvhdNqqKyM1YowrerfULl88_ykW3nbS67ceajk8XQozptVWvd1hNRM-0q6DMtPD_HpOHE_QY1zBXSF1V64H9WZr2sp3d77r8MGFN-b_6ksSwIOwWvYCq8ZUCW9M7t_q4dQhA5WAQQhkfW8kfRApO3dYcWu89-Fs8FdHJG9Vu_ALn42D5IytqeLaVWTFVY",
     altText: "A financial dashboard interface designed in a neo-brutalist style with data visualization charts and bold monospaced typography."
   },
@@ -276,34 +278,9 @@ export const projects: Project[] = [
       { name: "Pandas", variant: "neutral" }
     ],
     githubUrl: "https://github.com/Yamuna-97",
-    demoUrl: "#",
+    demoUrl: "https://appuct-review-sentiment-analysis-33cy7w2d6fpsns77fugqba.streamlit.app/",
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCcqp2HMDc37v8cK6MqTqXM7YDpfPz3QS-U2c76-BEppVCdbZk0pxQP0aiNc8LvQbvtP408ZzQhb2yA9Hn3ug2HVZddfARiDYENhFarpBcUOh5Dyx8_MPFUz3ooWt852PUkB897ecaQwH2JErGUcbQEbCzj5gtL_fNFijwgGXItH05P7foKERk3-v7-6O7_ZvvTz2NfMWiOGm2j-ywFGZlUZl_eFoFekzQWk2TMw1uGIf-Zoe0kwO73Iw",
     altText: "Product Review Sentiment Analysis natural language processing workflow and text classification."
-  },
-  {
-    id: "fraud-detection",
-    number: "06",
-    title: "UPI Fraud Detection Using Machine Learning",
-    category: "AI/ML",
-    categoryLabel: "Security & ML",
-    description: "A machine learning system developed to identify potentially fraudulent UPI transactions by analyzing transaction patterns and classifying suspicious activity.",
-    role: "ML Security Engineer",
-    year: "2024",
-    tags: [
-      { name: "Classification", variant: "secondary" },
-      { name: "Data Analysis", variant: "neutral" }
-    ],
-    techStack: [
-      { name: "Python", variant: "primary" },
-      { name: "Scikit-learn", variant: "secondary" },
-      { name: "TensorFlow", variant: "neutral" },
-      { name: "NumPy", variant: "neutral" },
-      { name: "Pandas", variant: "neutral" }
-    ],
-    githubUrl: "https://github.com/Yamuna-97",
-    demoUrl: "#",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD0ZHiZFAIhelHGQ6UnIj8MkGYPJy2XC4oHkZRyIl5R3me8U7XQNT08eDPvWwb519foon9V9heZfSfk8tl83Xpl7-Q6L1RXg1utaAM3BDufhU-7Y04teR7TzG--IICF9q-aLU4H4YIXVUWmcOgLvu6d9vncBFmVPtnnEVK0Ke3pnAdPSKun_1PP9cx-1h-o9dnE7hNso8taIXXtlsn86omomRt5fHj-UPHF83mdlgGwBuMFNM_7i-w3AA",
-    altText: "UPI Fraud Detection system interface with anomaly classification telemetry and high-contrast styling."
   }
 ];
 
@@ -312,7 +289,7 @@ export const socialLinks = [
     id: "github",
     logTag: "SYS_LOG://01",
     title: "GITHUB",
-    subtitle: "Review the code.",
+    subtitle: "github.com/Yamuna-97",
     icon: "code",
     href: "https://github.com/Yamuna-97",
     variant: "primary"
@@ -321,18 +298,18 @@ export const socialLinks = [
     id: "linkedin",
     logTag: "NET_MAP://02",
     title: "LINKEDIN",
-    subtitle: "Professional History.",
+    subtitle: "yamuna-kathirvel",
     icon: "work",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/yamuna-kathirvel-5b7738326",
     variant: "secondary"
   },
   {
     id: "email",
     logTag: "DIR_MSG://03",
     title: "EMAIL",
-    subtitle: "Direct Communication.",
+    subtitle: "yamunak972006@gmail.com",
     icon: "mail",
-    href: "mailto:yamunak.dev@gmail.com",
+    href: "mailto:yamunak972006@gmail.com",
     variant: "tertiary"
   }
 ];

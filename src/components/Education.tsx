@@ -103,9 +103,16 @@ export const Education: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-headline-md text-xl sm:text-2xl font-bold uppercase tracking-tight text-on-surface mb-3">
+                  <h3 className="font-headline-md text-xl sm:text-2xl font-bold uppercase tracking-tight text-on-surface mb-2">
                     {item.degree}
                   </h3>
+
+                  {item.institution && (
+                    <p className="font-body-md text-sm font-semibold text-primary flex items-center gap-1.5 mb-2">
+                      <span className="material-symbols-outlined text-lg">school</span>
+                      {item.institution}
+                    </p>
+                  )}
                 </div>
 
                 <div className="mt-6 pt-4 border-t-[2px] border-on-surface/30 flex items-center justify-between">

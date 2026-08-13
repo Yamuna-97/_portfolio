@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { projects } from '../data/portfolioData';
 import { GithubGraph } from './GithubGraph';
+import { ExternalLink } from 'lucide-react';
 
 export const Projects: React.FC = () => {
   const [filter, setFilter] = useState<'All' | 'AI/ML' | 'Web'>('All');
@@ -15,10 +16,9 @@ export const Projects: React.FC = () => {
   const p3 = projects.find(p => p.id === 'expense-tracker') || projects[2];
   const p4 = projects.find(p => p.id === 'farmer-buyer-marketplace') || projects[3];
   const p5 = projects.find(p => p.id === 'sentiment-analysis') || projects[4];
-  const p6 = projects.find(p => p.id === 'fraud-detection') || projects[5];
 
   return (
-    <section id="work" className="relative w-full py-20 sm:py-24 bg-surface border-t-[3px] border-on-surface overflow-hidden">
+    <section id="work" className="relative w-full py-20 sm:py-24 bg-surface border-t-[3px] border-on-surface overflow-hidden scroll-mt-20">
       {/* Neo-Brutalist Grid Background Texture */}
       <div 
         className="absolute inset-0 pointer-events-none opacity-[0.06] z-0" 
@@ -65,12 +65,12 @@ export const Projects: React.FC = () => {
 
         {/* Dynamic Projects Grid */}
         {filter === 'All' ? (
-          /* Asymmetrical Stitch Layout when All is selected */
+          /* Balanced Neo-Brutalist Layout */
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-gutter pb-16">
-            {/* Project 01: TeamFinder */}
+            {/* Project 01: TeamFinder (Full-width banner) */}
             {p1 && (
-              <article className="col-span-1 md:col-span-12 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col md:flex-row overflow-hidden group transition-all duration-300">
-                <div className="absolute top-0 left-0 bg-secondary-container text-on-secondary-fixed font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
+              <article className="col-span-1 md:col-span-12 border-[3px] border-on-surface shadow-[8px_8px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col md:flex-row overflow-hidden group transition-all duration-300">
+                <div className="absolute top-0 left-0 bg-secondary-container text-on-surface font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
                   {p1.number}
                 </div>
 
@@ -82,7 +82,7 @@ export const Projects: React.FC = () => {
                           key={tag.name}
                           className={`border-[2px] border-on-surface px-2.5 py-1 font-code-sm text-xs uppercase font-bold ${
                             tag.variant === 'primary'
-                              ? 'bg-surface text-primary'
+                              ? 'bg-primary text-on-primary'
                               : 'bg-surface text-on-surface'
                           }`}
                         >
@@ -91,11 +91,11 @@ export const Projects: React.FC = () => {
                       ))}
                     </div>
 
-                    <h3 className="font-headline-lg text-2xl sm:text-4xl font-bold text-on-surface mb-4 uppercase tracking-tight">
+                    <h3 className="font-headline-lg text-3xl sm:text-5xl font-bold text-on-surface mb-4 uppercase tracking-tight">
                       {p1.title}
                     </h3>
 
-                    <p className="font-body-md text-sm sm:text-base text-on-surface-variant mb-6 leading-relaxed">
+                    <p className="font-body-md text-base text-on-surface-variant mb-6 leading-relaxed">
                       {p1.description}
                     </p>
 
@@ -103,7 +103,7 @@ export const Projects: React.FC = () => {
                       {p1.techStack?.map((tech) => (
                         <span
                           key={tech.name}
-                          className="font-code-sm text-[11px] font-bold px-2 py-0.5 border border-on-surface/50 bg-surface-container-low"
+                          className="font-code-sm text-xs font-bold px-2.5 py-1 border border-on-surface/50 bg-surface-container-low"
                         >
                           {tech.name}
                         </span>
@@ -111,14 +111,14 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
-                  <div className="flex flex-wrap gap-4 pt-2">
+                  <div className="flex flex-wrap gap-3">
                     <a
                       href={p1.githubUrl || 'https://github.com/Yamuna-97'}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
+                      className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed uppercase transition-colors"
                     >
-                      <span>View Code</span>
+                      <span>VIEW CODE</span>
                       <span className="material-symbols-outlined text-base">arrow_forward</span>
                     </a>
                   </div>
@@ -135,14 +135,14 @@ export const Projects: React.FC = () => {
               </article>
             )}
 
-            {/* Project 02: Bird & Transmission Line Detection */}
+            {/* Project 02: Bird Detection on Power Transmission Lines (7 cols) */}
             {p2 && (
-              <article className="col-span-1 md:col-span-7 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col overflow-hidden group transition-all duration-300">
-                <div className="absolute top-0 left-0 bg-primary-container text-on-primary-container font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
+              <article className="col-span-1 md:col-span-7 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col justify-between overflow-hidden group transition-all duration-300">
+                <div className="absolute top-0 left-0 bg-primary text-on-primary font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
                   {p2.number}
                 </div>
 
-                <div className="h-64 sm:h-72 border-b-[3px] border-on-surface bg-surface-variant relative overflow-hidden">
+                <div className="h-60 sm:h-72 border-b-[3px] border-on-surface bg-surface-variant relative overflow-hidden">
                   <img
                     className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500"
                     src={p2.image}
@@ -157,11 +157,7 @@ export const Projects: React.FC = () => {
                       {p2.tags?.map((tag) => (
                         <span
                           key={tag.name}
-                          className={`border-[2px] border-on-surface px-2.5 py-1 font-code-sm text-xs uppercase font-bold ${
-                            tag.variant === 'primary'
-                              ? 'bg-surface text-primary'
-                              : 'bg-surface text-on-surface'
-                          }`}
+                          className="border-[2px] border-on-surface px-2.5 py-1 font-code-sm text-xs uppercase font-bold bg-surface text-on-surface"
                         >
                           {tag.name}
                         </span>
@@ -188,20 +184,22 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
-                  <a
-                    href={p2.githubUrl || 'https://github.com/Yamuna-97'}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors mt-auto self-start bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
-                  >
-                    <span>View Details</span>
-                    <span className="material-symbols-outlined text-base">arrow_forward</span>
-                  </a>
+                  <div className="flex flex-wrap gap-3 mt-auto">
+                    <a
+                      href={p2.githubUrl || 'https://github.com/Yamuna-97'}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors self-start bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
+                    >
+                      <span>VIEW CODE</span>
+                      <span className="material-symbols-outlined text-base">arrow_forward</span>
+                    </a>
+                  </div>
                 </div>
               </article>
             )}
 
-            {/* Project 03: Expense Tracker */}
+            {/* Project 03: Expense Tracker with LIVE DEMO (5 cols) */}
             {p3 && (
               <article className="col-span-1 md:col-span-5 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col overflow-hidden group transition-all duration-300">
                 <div className="absolute top-0 left-0 bg-tertiary-container text-on-tertiary-container font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
@@ -228,17 +226,42 @@ export const Projects: React.FC = () => {
                         </span>
                       ))}
                     </div>
+
+                    <div className="flex flex-wrap gap-2 mb-6">
+                      {p3.techStack?.map((tech) => (
+                        <span
+                          key={tech.name}
+                          className="font-code-sm text-[11px] font-bold px-2 py-0.5 border border-on-surface/50 bg-surface-container-low"
+                        >
+                          {tech.name}
+                        </span>
+                      ))}
+                    </div>
                   </div>
 
-                  <a
-                    href={p3.githubUrl || 'https://github.com/Yamuna-97'}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors mt-auto self-start bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed mb-4"
-                  >
-                    <span>View Details</span>
-                    <span className="material-symbols-outlined text-base">arrow_forward</span>
-                  </a>
+                  <div className="flex flex-wrap gap-3 mb-6 mt-auto">
+                    {p3.demoUrl && p3.demoUrl !== '#' && (
+                      <a
+                        href={p3.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-code-label text-xs sm:text-sm font-bold bg-primary text-on-primary px-4 py-2 border-[2px] border-on-surface shadow-[3px_3px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#1b1b23] transition-all uppercase"
+                      >
+                        <span>LIVE DEMO</span>
+                        <ExternalLink size={15} />
+                      </a>
+                    )}
+
+                    <a
+                      href={p3.githubUrl || 'https://github.com/Yamuna-97'}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed transition-colors"
+                    >
+                      <span>CODE</span>
+                      <span className="material-symbols-outlined text-base">arrow_forward</span>
+                    </a>
+                  </div>
                 </div>
 
                 <div className="h-48 sm:h-52 border-t-[3px] border-on-surface bg-surface-variant relative overflow-hidden">
@@ -252,16 +275,25 @@ export const Projects: React.FC = () => {
               </article>
             )}
 
-            {/* Project 04: Farmer-Buyer Direct Marketplace */}
+            {/* Project 04: Farmer-Buyer Direct Marketplace (6 cols) */}
             {p4 && (
-              <article className="col-span-1 md:col-span-12 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col md:flex-row-reverse overflow-hidden group transition-all duration-300">
-                <div className="absolute top-0 left-0 md:left-auto md:right-0 bg-primary-container text-on-primary-container font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] md:border-r-0 md:border-l-[3px] border-b-[3px] border-on-surface z-10">
+              <article className="col-span-1 md:col-span-6 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col justify-between overflow-hidden group transition-all duration-300">
+                <div className="absolute top-0 left-0 bg-primary-container text-on-primary-container font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
                   {p4.number}
                 </div>
 
-                <div className="w-full md:w-1/2 p-6 sm:p-10 pt-16 sm:pt-16 flex flex-col justify-between border-b-[3px] md:border-b-0 md:border-l-[3px] border-on-surface">
+                <div className="h-56 sm:h-64 border-b-[3px] border-on-surface bg-surface-variant relative overflow-hidden">
+                  <img
+                    className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src={p4.image}
+                    alt={p4.altText || p4.title}
+                    loading="lazy"
+                  />
+                </div>
+
+                <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
                   <div>
-                    <div className="flex flex-wrap gap-2 mb-6">
+                    <div className="flex flex-wrap gap-2 mb-4">
                       {p4.tags?.map((tag) => (
                         <span
                           key={tag.name}
@@ -276,7 +308,7 @@ export const Projects: React.FC = () => {
                       ))}
                     </div>
 
-                    <h3 className="font-headline-lg text-2xl sm:text-4xl font-bold text-on-surface mb-4 uppercase tracking-tight">
+                    <h3 className="font-headline-lg text-2xl sm:text-3xl font-bold text-on-surface mb-3 uppercase tracking-tight">
                       {p4.title}
                     </h3>
 
@@ -284,7 +316,7 @@ export const Projects: React.FC = () => {
                       {p4.description}
                     </p>
 
-                    <div className="flex flex-wrap gap-2 mb-8">
+                    <div className="flex flex-wrap gap-2 mb-6">
                       {p4.techStack?.map((tech) => (
                         <span
                           key={tech.name}
@@ -296,46 +328,40 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
-                  <a
-                    href={p4.githubUrl || 'https://github.com/Yamuna-97'}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors self-start bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
-                  >
-                    <span>View Details</span>
-                    <span className="material-symbols-outlined text-base">arrow_forward</span>
-                  </a>
-                </div>
-
-                <div className="w-full md:w-1/2 h-64 sm:h-80 md:h-auto bg-surface-variant relative overflow-hidden">
-                  <img
-                    className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500"
-                    src={p4.image}
-                    alt={p4.altText || p4.title}
-                    loading="lazy"
-                  />
+                  <div className="flex flex-wrap gap-3 mt-auto">
+                    <a
+                      href={p4.githubUrl || 'https://github.com/Yamuna-97'}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
+                    >
+                      <span>VIEW CODE</span>
+                      <span className="material-symbols-outlined text-base">arrow_forward</span>
+                    </a>
+                  </div>
                 </div>
               </article>
             )}
 
-            {/* Project 05: Product Review Sentiment Analysis */}
+            {/* Project 05: Product Review Sentiment Analysis with LIVE DEMO (6 cols) */}
             {p5 && (
-              <article className="col-span-1 md:col-span-6 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col overflow-hidden group transition-all duration-300">
+              <article className="col-span-1 md:col-span-6 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-surface-container-lowest relative flex flex-col justify-between overflow-hidden group transition-all duration-300">
                 <div className="absolute top-0 left-0 bg-secondary-container text-on-secondary-fixed font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
                   {p5.number}
                 </div>
 
-                <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between pt-16 sm:pt-20 min-h-[320px]">
+                <div className="h-56 sm:h-64 border-b-[3px] border-on-surface bg-surface-variant relative overflow-hidden">
+                  <img
+                    className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src={p5.image}
+                    alt={p5.altText || p5.title}
+                    loading="lazy"
+                  />
+                </div>
+
+                <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
                   <div>
-                    <h3 className="font-headline-md text-xl sm:text-2xl font-bold text-on-surface mb-3 uppercase tracking-tight leading-tight">
-                      {p5.title}
-                    </h3>
-
-                    <p className="font-body-md text-sm sm:text-base text-on-surface-variant mb-6 leading-relaxed">
-                      {p5.description}
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-6">
+                    <div className="flex flex-wrap gap-2 mb-4">
                       {p5.tags?.map((tag) => (
                         <span
                           key={tag.name}
@@ -350,6 +376,14 @@ export const Projects: React.FC = () => {
                       ))}
                     </div>
 
+                    <h3 className="font-headline-md text-xl sm:text-2xl font-bold text-on-surface mb-3 uppercase tracking-tight leading-tight">
+                      {p5.title}
+                    </h3>
+
+                    <p className="font-body-md text-sm sm:text-base text-on-surface-variant mb-6 leading-relaxed">
+                      {p5.description}
+                    </p>
+
                     <div className="flex flex-wrap gap-2 mb-6">
                       {p5.techStack?.map((tech) => (
                         <span
@@ -362,72 +396,29 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
-                  <a
-                    href={p5.githubUrl || 'https://github.com/Yamuna-97'}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors mt-auto self-start bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
-                  >
-                    <span>View Details</span>
-                    <span className="material-symbols-outlined text-base">arrow_forward</span>
-                  </a>
-                </div>
-              </article>
-            )}
+                  <div className="flex flex-wrap gap-3 mt-auto">
+                    {p5.demoUrl && p5.demoUrl !== '#' && (
+                      <a
+                        href={p5.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-code-label text-xs sm:text-sm font-bold bg-primary text-on-primary px-4 py-2 border-[2px] border-on-surface shadow-[3px_3px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#1b1b23] transition-all uppercase"
+                      >
+                        <span>LIVE DEMO</span>
+                        <ExternalLink size={15} />
+                      </a>
+                    )}
 
-            {/* Project 06: UPI Fraud Detection Using Machine Learning */}
-            {p6 && (
-              <article className="col-span-1 md:col-span-6 border-[3px] border-on-surface shadow-[6px_6px_0px_#1b1b23] hover:shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] bg-on-surface text-surface relative flex flex-col overflow-hidden group transition-all duration-300">
-                <div className="absolute top-0 left-0 bg-tertiary-container text-on-tertiary-container font-code-label text-xs sm:text-sm font-bold px-4 py-2 border-r-[3px] border-b-[3px] border-on-surface z-10">
-                  {p6.number}
-                </div>
-
-                <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between pt-16 sm:pt-20 min-h-[320px]">
-                  <div>
-                    <h3 className="font-headline-md text-xl sm:text-2xl font-bold text-surface mb-3 uppercase tracking-tight leading-tight">
-                      {p6.title}
-                    </h3>
-
-                    <p className="font-body-md text-sm sm:text-base text-surface-variant mb-6 leading-relaxed">
-                      {p6.description}
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {p6.tags?.map((tag) => (
-                        <span
-                          key={tag.name}
-                          className={`border-[2px] border-surface px-2.5 py-1 font-code-sm text-xs uppercase font-bold ${
-                            tag.variant === 'secondary'
-                              ? 'text-secondary-fixed bg-on-surface'
-                              : 'text-surface bg-on-surface'
-                          }`}
-                        >
-                          {tag.name}
-                        </span>
-                      ))}
-                    </div>
-
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {p6.techStack?.map((tech) => (
-                        <span
-                          key={tech.name}
-                          className="font-code-sm text-[11px] font-bold px-2 py-0.5 border border-surface/40 text-surface/90"
-                        >
-                          {tech.name}
-                        </span>
-                      ))}
-                    </div>
+                    <a
+                      href={p5.githubUrl || 'https://github.com/Yamuna-97'}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed transition-colors"
+                    >
+                      <span>CODE</span>
+                      <span className="material-symbols-outlined text-base">arrow_forward</span>
+                    </a>
                   </div>
-
-                  <a
-                    href={p6.githubUrl || 'https://github.com/Yamuna-97'}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-secondary-fixed uppercase group-hover:text-white transition-colors mt-auto self-start border-[2px] border-secondary-fixed px-4 py-2 shadow-[2px_2px_0px_#ffe083] hover:bg-secondary-fixed/20"
-                  >
-                    <span>View Details</span>
-                    <span className="material-symbols-outlined text-base">arrow_forward</span>
-                  </a>
                 </div>
               </article>
             )}
@@ -492,15 +483,29 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
-                  <a
-                    href={project.githubUrl || 'https://github.com/Yamuna-97'}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase group-hover:text-primary transition-colors mt-auto self-start bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed"
-                  >
-                    <span>View Details</span>
-                    <span className="material-symbols-outlined text-base">arrow_forward</span>
-                  </a>
+                  <div className="flex flex-wrap gap-3 mt-auto">
+                    {project.demoUrl && project.demoUrl !== '#' && (
+                      <a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-code-label text-xs sm:text-sm font-bold bg-primary text-on-primary px-4 py-2 border-[2px] border-on-surface shadow-[3px_3px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#1b1b23] transition-all uppercase"
+                      >
+                        <span>LIVE DEMO</span>
+                        <ExternalLink size={15} />
+                      </a>
+                    )}
+
+                    <a
+                      href={project.githubUrl || 'https://github.com/Yamuna-97'}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-code-label text-xs sm:text-sm font-bold text-on-surface uppercase bg-surface border-[2px] border-on-surface px-4 py-2 shadow-[2px_2px_0px_#1b1b23] hover:bg-primary-fixed transition-colors"
+                    >
+                      <span>CODE</span>
+                      <span className="material-symbols-outlined text-base">arrow_forward</span>
+                    </a>
+                  </div>
                 </div>
               </article>
             ))}

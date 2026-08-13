@@ -42,7 +42,17 @@ export const Footer: React.FC = () => {
               </a>
 
               <a
-                href="mailto:yamunak.dev@gmail.com"
+                href="https://www.linkedin.com/in/yamuna-kathirvel-5b7738326"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn external link"
+                className="p-2.5 border-[2px] border-on-surface bg-surface hover:bg-secondary-container shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_#1b1b23] transition-all"
+              >
+                <ExternalLink size={18} />
+              </a>
+
+              <a
+                href="mailto:yamunak972006@gmail.com"
                 aria-label="Email contact"
                 className="p-2.5 border-[2px] border-on-surface bg-surface hover:bg-secondary-container shadow-[4px_4px_0px_#1b1b23] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_#1b1b23] transition-all"
               >

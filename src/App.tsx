@@ -13,12 +13,12 @@ export function App() {
   const [activeSection, setActiveSection] = useState<string>('about');
 
   return (
-    <div className="min-h-screen bg-surface font-body-md text-on-surface flex flex-col selection:bg-secondary-container selection:text-on-surface">
+    <div className="min-h-screen bg-surface font-body-md text-on-surface flex flex-col selection:bg-secondary-container selection:text-on-surface w-full overflow-x-hidden">
       {/* Top Fixed Brutalist Header */}
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
 
       {/* Main Content Sections */}
-      <main id="top" className="flex-1 w-full pt-20">
+      <main id="top" className="flex-1 w-full pt-20 overflow-x-hidden">
         <Hero />
         <About />
         <Education />
