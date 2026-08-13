@@ -6,7 +6,6 @@ export const Skills: React.FC = () => {
   const databases = skillCategories.find(c => c.id === 'databases');
   const aimlCore = skillCategories.find(c => c.id === 'aiml');
   const frameworks = skillCategories.find(c => c.id === 'frameworks');
-  const webdev = skillCategories.find(c => c.id === 'web');
   const tools = skillCategories.find(c => c.id === 'tools');
 
   return (
