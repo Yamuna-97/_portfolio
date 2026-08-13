@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { TetrisIntro } from './components/TetrisIntro';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -14,6 +15,9 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-surface font-body-md text-on-surface flex flex-col selection:bg-secondary-container selection:text-on-surface w-full overflow-x-hidden">
+      {/* 5-Second Full-Screen Tetris Intro Loader */}
+      <TetrisIntro duration={5000} />
+
       {/* Top Fixed Brutalist Header */}
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
 
