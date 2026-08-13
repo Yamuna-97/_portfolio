@@ -34,7 +34,7 @@ export const About: React.FC = () => {
               📍 Tamil Nadu, India
             </span>
             <span className="font-code-sm text-xs font-semibold px-3 py-1.5 bg-secondary-container border-[2px] border-on-surface shadow-[3px_3px_0px_#1b1b23]">
-              🎓 B.Tech AI & Data Science
+              🎓 B.Tech Artificial Intelligence and Data Science
             </span>
             <span className="font-code-sm text-xs font-semibold px-3 py-1.5 bg-primary text-on-primary border-[2px] border-on-surface shadow-[3px_3px_0px_#1b1b23]">
               ⚡ Open to High-Impact Opportunities
@@ -44,6 +44,7 @@ export const About: React.FC = () => {
 
         {/* Right Column: Terminal Component */}
         <div className="lg:col-span-5 mt-6 lg:mt-0 relative group">
+          {/* Terminal Component */}
           <div className="border-[3px] border-on-surface shadow-[8px_8px_0px_#1b1b23] sm:shadow-[12px_12px_0px_#1b1b23] bg-on-surface overflow-hidden flex flex-col group-hover:-translate-y-1 group-hover:-translate-x-1 group-hover:shadow-[14px_14px_0px_#1b1b23] transition-all duration-300">
             {/* Terminal Header */}
             <div className="border-b-[3px] border-on-surface bg-surface-variant px-4 py-3 flex items-center justify-between">

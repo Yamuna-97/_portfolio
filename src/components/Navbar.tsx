@@ -11,6 +11,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
 
   const navItems = [
     { id: 'about', label: 'About', path: '#about' },
+    { id: 'education', label: 'Education', path: '#education' },
+    { id: 'experience', label: 'Experience', path: '#experience' },
     { id: 'work', label: 'Work', path: '#work' },
     { id: 'skills', label: 'Skills', path: '#skills' },
     { id: 'contact', label: 'Contact', path: '#contact' },
@@ -19,7 +21,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
   // Update active section on scroll
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['contact', 'skills', 'work', 'about'];
+      const sections = ['contact', 'skills', 'work', 'experience', 'education', 'about'];
       const scrollPos = window.scrollY + 200;
 
       for (const sectionId of sections) {
@@ -88,8 +90,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
           })}
 
           {/* Avatar Icon */}
-          <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center border-[2px] border-on-surface shadow-[2px_2px_0px_#1b1b23] ml-2">
-            <span className="material-symbols-outlined text-on-primary text-[18px]">person</span>
+          <div className="w-8 h-8 rounded-full overflow-hidden border-[2px] border-on-surface shadow-[2px_2px_0px_#1b1b23] ml-2 flex-shrink-0">
+            <img src="/profile.jpg" alt="Yamuna K" className="w-full h-full object-cover object-top" />
           </div>
         </nav>
 

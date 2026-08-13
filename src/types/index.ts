@@ -39,6 +39,26 @@ export interface SkillCategory {
   skills: SkillItem[];
 }
 
+export interface EducationItem {
+  id: string;
+  degree: string;
+  institution?: string;
+  period: string;
+  gradeLabel: string;
+  gradeValue: string;
+  isCurrent?: boolean;
+  tag?: string;
+}
+
+export interface ExperienceItem {
+  id: string;
+  role: string;
+  company: string;
+  period: string;
+  description: string;
+  type: string;
+}
+
 export interface PersonalInfo {
   name: string;
   handle: string;
@@ -46,7 +66,13 @@ export interface PersonalInfo {
   tagline: string;
   location: string;
   degree: string;
+  profileImage?: string;
   aboutText: string[];
+  internship?: {
+    role: string;
+    company: string;
+    description: string;
+  };
   terminalData: {
     name: string;
     role: string;

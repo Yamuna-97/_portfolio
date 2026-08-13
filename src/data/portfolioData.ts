@@ -1,23 +1,71 @@
-import type { PersonalInfo, Project, SkillCategory } from '../types';
+import type { EducationItem, ExperienceItem, PersonalInfo, Project, SkillCategory } from '../types';
 
 export const personalInfo: PersonalInfo = {
   name: "Yamuna K",
   handle: "YAMUNA.K",
-  title: "AI / Machine Learning Engineer + Full-Stack Developer",
+  title: "AI & ML Enthusiast | Machine Learning | Computer Vision | Full-Stack Development",
   tagline: "I build intelligent systems.",
   location: "Tamil Nadu, India",
-  degree: "B.Tech in Artificial Intelligence & Data Science",
+  degree: "B.Tech Artificial Intelligence and Data Science",
+  profileImage: "/profile.jpg",
   aboutText: [
     "An aspiring AI & Software Engineer hailing from Tamil Nadu, India. Currently pursuing my B.Tech in Artificial Intelligence and Data Science.",
     "I thrive at the intersection of raw data and interactive experiences. Whether it's training machine learning models, deploying computer vision pipelines, or architecting full-stack applications, I enjoy building systems that are both highly functional and brutally efficient."
   ],
+  internship: {
+    role: "Software Development Intern",
+    company: "CopterCode",
+    description: "Worked as an intern at CopterCode, gaining practical experience in software development and working with real-world application development workflows. The internship provided hands-on exposure to development practices, problem solving, collaboration, and applying technical knowledge to practical software projects."
+  },
   terminalData: {
     name: "Yamuna K",
-    role: "AI & Software Eng.",
+    role: "AI & ML Enthusiast",
     focus: "[ AI, ML, CV, Full-Stack ]",
     status: "BUILDING",
   }
 };
+
+export const educationTimeline: EducationItem[] = [
+  {
+    id: "10th",
+    degree: "Secondary School — 10th Standard",
+    period: "2022",
+    gradeLabel: "Percentage",
+    gradeValue: "93%",
+    isCurrent: false,
+    tag: "SECONDARY"
+  },
+  {
+    id: "12th",
+    degree: "Higher Secondary — 12th Standard",
+    period: "2024",
+    gradeLabel: "Percentage",
+    gradeValue: "93.3%",
+    isCurrent: false,
+    tag: "HIGHER SECONDARY"
+  },
+  {
+    id: "btech",
+    degree: "B.Tech — Artificial Intelligence and Data Science",
+    institution: "Kongu Engineering College",
+    period: "2024 – 2028",
+    gradeLabel: "CGPA",
+    gradeValue: "8.65",
+    isCurrent: true,
+    tag: "UNDERGRADUATE"
+  }
+];
+
+export const experienceList: ExperienceItem[] = [
+  {
+    id: "coptercode",
+    role: "Software Development Intern",
+    company: "CopterCode",
+    period: "July 2026",
+    description: "Worked as an intern at CopterCode, gaining practical experience in software development and working with real-world application development workflows. The internship provided hands-on exposure to development practices, problem solving, collaboration, and applying technical knowledge to practical software projects.",
+    type: "INTERNSHIP"
+  }
+];
 
 export const skillCategories: SkillCategory[] = [
   {

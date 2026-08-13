@@ -2,8 +2,10 @@ import { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
-import { Skills } from './components/Skills';
+import { Education } from './components/Education';
+import { Experience } from './components/Experience';
 import { Projects } from './components/Projects';
+import { Skills } from './components/Skills';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 
@@ -19,8 +21,10 @@ export function App() {
       <main id="top" className="flex-1 w-full pt-20">
         <Hero />
         <About />
-        <Skills />
+        <Education />
+        <Experience />
         <Projects />
+        <Skills />
         <Contact />
       </main>
 
