@@ -22,119 +22,240 @@ export const personalInfo: PersonalInfo = {
 export const skillCategories: SkillCategory[] = [
   {
     id: "languages",
-    blockId: "BLK_01",
-    title: "LANGUAGES",
+    blockId: "01",
+    title: "Programming Languages",
     icon: "terminal",
     type: "chips",
     skills: [
-      { name: "PYTHON", highlight: true },
-      { name: "C/C++", highlight: true },
-      { name: "JAVA", highlight: true },
-      { name: "JAVASCRIPT", highlight: true },
-      { name: "SQL", highlight: true },
+      { name: "Python", highlight: true },
+      { name: "Java" },
+      { name: "C" },
+      { name: "JavaScript" },
+    ]
+  },
+  {
+    id: "databases",
+    blockId: "02",
+    title: "Databases",
+    icon: "database",
+    type: "list",
+    skills: [
+      { name: "MySQL" },
+      { name: "MongoDB" },
+      { name: "Supabase" },
     ]
   },
   {
     id: "aiml",
-    blockId: "BLK_02",
-    title: "AI & MACHINE LEARNING",
-    icon: "neurology",
-    type: "meters",
+    blockId: "03",
+    title: "Machine Learning & AI Core",
+    icon: "psychology",
+    type: "grid",
     skills: [
-      { name: "PYTORCH", level: 90 },
-      { name: "TENSORFLOW", level: 85 },
-      { name: "OPENCV", level: 80 },
-      { name: "YOLO", level: 95 },
+      { name: "Machine Learning", icon: "psychology", highlight: true },
+      { name: "Deep Learning", icon: "neurology", highlight: true },
+      { name: "Computer Vision", icon: "visibility" },
+      { name: "Natural Language Processing", icon: "translate" },
+      { name: "Generative AI", icon: "auto_awesome" },
+    ]
+  },
+  {
+    id: "frameworks",
+    blockId: "04",
+    title: "AI / ML Libraries & Frameworks",
+    icon: "hub",
+    type: "chips",
+    skills: [
+      { name: "PyTorch", highlight: true },
+      { name: "TensorFlow", highlight: true },
+      { name: "Scikit-learn" },
+      { name: "OpenCV" },
+      { name: "YOLO" },
+      { name: "NumPy" },
+      { name: "Pandas" },
     ]
   },
   {
     id: "web",
-    blockId: "BLK_03",
-    title: "WEB STACK",
-    icon: "language",
-    type: "chips",
+    blockId: "05",
+    title: "Web Development",
+    icon: "code",
+    type: "list",
     skills: [
-      { name: "REACT" },
-      { name: "NODE.JS" },
-      { name: "HTML/CSS" },
-      { name: "TAILWIND" },
-      { name: "EXPRESS" },
+      { name: "HTML" },
+      { name: "CSS" },
+      { name: "JavaScript" },
+      { name: "React" },
+      { name: "Node.js" },
+      { name: "Express.js" },
+      { name: "Tailwind CSS" },
     ]
   },
   {
     id: "tools",
-    blockId: "BLK_04",
-    title: "TOOLS & ENV",
+    blockId: "06",
+    title: "Developer Tools & Platforms",
     icon: "construction",
-    type: "list",
+    type: "chips",
     skills: [
-      { name: "GIT & GITHUB" },
-      { name: "DOCKER" },
-      { name: "VS CODE" },
-      { name: "LINUX/BASH" },
+      { name: "Git" },
+      { name: "GitHub" },
+      { name: "VS Code" },
+      { name: "Anaconda" },
+      { name: "Google Colab" },
+      { name: "Streamlit" },
     ]
   }
 ];
 
 export const projects: Project[] = [
   {
-    id: "object-detection",
+    id: "teamfinder",
     number: "01",
-    title: "AI Object Detection System",
+    title: "TeamFinder",
+    category: "Web",
+    categoryLabel: "Full-Stack Development",
+    description: "A platform designed to help students find suitable project teammates based on their interests, skills, and project requirements.",
+    role: "Full-Stack Developer",
+    year: "2024",
+    tags: [
+      { name: "Full-Stack Development", variant: "primary" },
+      { name: "Web Application", variant: "neutral" }
+    ],
+    techStack: [
+      { name: "React", variant: "primary" },
+      { name: "Node.js", variant: "neutral" },
+      { name: "Express.js", variant: "neutral" },
+      { name: "MongoDB", variant: "secondary" },
+      { name: "Tailwind CSS", variant: "neutral" }
+    ],
+    githubUrl: "https://github.com/Yamuna-97",
+    demoUrl: "#",
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCMdvzTCgzczKOh3aaqrd7qC0Lm_UrJVM9gAxFJ5KV7v-hdmx9PTnBGc4gsDtwYP4jW8B56ACMlhN7J1W3sMP9f6tgOFNRYG6wYFya8Dl7-ZtDsaixiRuYDuKiSu-_jXaWTIWfFysipLLTTN2XyxGot1BIdndsW0SqfTMI6zdriJTrD_9Manw2URkgYggU9P-K9g87boRY_TCVtkmM9-i7a2N3hIehoEqOIMx4z2423767p8-N3-hM",
+    altText: "A neo-brutalist web application interface showcasing user profiles and team matching logic with stark black borders and high contrast layout."
+  },
+  {
+    id: "bird-detection",
+    number: "02",
+    title: "Bird & Transmission Line Detection",
     category: "AI/ML",
     categoryLabel: "Computer Vision",
-    description: "Real-time object detection pipeline optimized for edge devices, achieving 60fps inference on constrained hardware with custom YOLOv8 backbone pruning.",
-    role: "Lead Engineer",
+    description: "A computer vision system for detecting birds and transmission lines using deep learning-based object detection via YOLO.",
+    role: "Computer Vision Engineer",
     year: "2024",
+    tags: [
+      { name: "Computer Vision", variant: "primary" },
+      { name: "Deep Learning", variant: "neutral" }
+    ],
     techStack: [
       { name: "Python", variant: "primary" },
-      { name: "YOLOv8", variant: "secondary" },
-      { name: "OpenCV", variant: "neutral" }
+      { name: "YOLO", variant: "secondary" },
+      { name: "OpenCV", variant: "neutral" },
+      { name: "PyTorch", variant: "primary" }
     ],
     githubUrl: "https://github.com/Yamuna-97",
     demoUrl: "#",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD0ZHiZFAIhelHGQ6UnIj8MkGYPJy2XC4oHkZRyIl5R3me8U7XQNT08eDPvWwb519foon9V9heZfSfk8tl83Xpl7-Q6L1RXg1utaAM3BDufhU-7Y04teR7TzG--IICF9q-aLU4H4YIXVUWmcOgLvu6d9vncBFmVPtnnEVK0Ke3pnAdPSKun_1PP9cx-1h-o9dnE7hNso8taIXXtlsn86omomRt5fHj-UPHF83mdlgGwBuMFNM_7i-w3AA",
-    altText: "Neo-brutalist tech illustration showing abstract object detection bounding boxes on high contrast off-white background with electric indigo neon outlines."
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAy7h_KvnrWRFuSlT91EP-lfOMaVwOp2Wk0tNA6W4YlilR1AThTaHp2JUy-swz7zPIM4dnO3Y9bwIybQIvlsZN8RI_v_NcYVaix2LljCK0kLymJnZRuIuy8xJ2G2DEhikQE6_d1tAs1BzeUO-KurfBRnRwvI0pZn3GuvXx4ojJ4Eh64TDLPqsvvMoMTCV9OL7xHjLu3b5neEezS4oJ2hgphvbdLjSzjLSV3NdBsQTMGgkGtV-MuIgY",
+    altText: "Computer vision analysis overlay showing bounding boxes detecting birds near electrical transmission lines with terminal overlay aesthetic."
   },
   {
-    id: "ecommerce-platform",
-    number: "02",
-    title: "E-Commerce Platform Architecture",
+    id: "expense-tracker",
+    number: "03",
+    title: "Expense Tracker",
     category: "Web",
-    categoryLabel: "Full-Stack Web",
-    description: "Highly scalable modular full-stack architecture handling concurrent transactions with sub-100ms latency, featuring reactive caching and robust cart state management.",
-    role: "Full Stack Dev",
+    categoryLabel: "Web Dev & Data",
+    description: "A web application designed to help users record, organize, and monitor their personal expenses with robust data management.",
+    role: "Full-Stack Developer",
     year: "2024",
+    tags: [
+      { name: "Web Dev", variant: "neutral" },
+      { name: "Data Mgt", variant: "neutral" }
+    ],
     techStack: [
+      { name: "JavaScript", variant: "primary" },
       { name: "React", variant: "neutral" },
       { name: "Node.js", variant: "neutral" },
-      { name: "Express", variant: "neutral" },
-      { name: "MongoDB", variant: "neutral" },
-      { name: "Redis", variant: "primary" }
+      { name: "MySQL", variant: "secondary" },
+      { name: "Tailwind CSS", variant: "neutral" }
     ],
     githubUrl: "https://github.com/Yamuna-97",
     demoUrl: "#",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAaehHS_6k2i8O1jLrUPmeU0SSUr9jFjfqK8d_UzveDGAhPWj3Hb4tydhG40gdyedIFAqG0x7tHyEVtu5SQXJmeiXtFa2BnUMlpByFnDwWQCJtLg51E36zHyXYjytnif4A-4EQALk7erhF_BuxhqDzwv9pdIdRsv3oxNw90-DkrNGaTiI4Xg_54rpd9dyHXXesCKilr1i7Y91qivYC0JS9qnhr3sKj3TpfmkqpdBqrEOxzIHpAUSoo54g",
-    altText: "Neo-brutalist tech illustration showing 3D isometric server rack and network nodes with electric indigo and soft yellow accents."
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAViHqIlRVeyHyJN3hhVOjoku879y-OuJ43FK0R9kOtzAhtCBKk3TuOSGrvhdNqqKyM1YowrerfULl88_ykW3nbS67ceajk8XQozptVWvd1hNRM-0q6DMtPD_HpOHE_QY1zBXSF1V64H9WZr2sp3d77r8MGFN-b_6ksSwIOwWvYCq8ZUCW9M7t_q4dQhA5WAQQhkfW8kfRApO3dYcWu89-Fs8FdHJG9Vu_ALn42D5IytqeLaVWTFVY",
+    altText: "A financial dashboard interface designed in a neo-brutalist style with data visualization charts and bold monospaced typography."
   },
   {
-    id: "sentiment-analyzer",
-    number: "03",
-    title: "ML Sentiment Analyzer",
+    id: "farmer-buyer-marketplace",
+    number: "04",
+    title: "Farmer-Buyer Direct Marketplace Portal",
+    category: "Web",
+    categoryLabel: "Marketplace",
+    description: "A web platform designed to connect farmers directly with buyers, helping simplify the agricultural selling process and improve accessibility.",
+    role: "Full-Stack Developer",
+    year: "2024",
+    tags: [
+      { name: "Marketplace", variant: "primary" },
+      { name: "Database", variant: "neutral" }
+    ],
+    techStack: [
+      { name: "React", variant: "primary" },
+      { name: "Node.js", variant: "neutral" },
+      { name: "Express.js", variant: "neutral" },
+      { name: "MongoDB", variant: "secondary" },
+      { name: "Supabase", variant: "neutral" }
+    ],
+    githubUrl: "https://github.com/Yamuna-97",
+    demoUrl: "#",
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAbOHLpd4JkOU45_e_ygaDLggpjd45plkFqmC20KZCsgOscf16EmcXI9hwP8j1G_EdXTe82terJluUDFWy0HwoT1U8TgvY0PQvxGcFRifJU-xsReXEfnKUTGjSPYiBeVhMw3p167RBMx6XxIZWJH7-z2BQaG7lcZyWmTFoBoarQ_KBOBOyb0WPGUOmqmtgs3c_708NZ7C80Ujob39Qvb2M9MTLUZVNQKUgTjbxPgka9JHPI6fo0Cjk",
+    altText: "An agricultural marketplace web interface with neo-brutalist aesthetic displaying crop listings and transaction data."
+  },
+  {
+    id: "sentiment-analysis",
+    number: "05",
+    title: "Product Review Sentiment Analysis",
     category: "AI/ML",
     categoryLabel: "NLP / ML",
-    description: "A deep learning model fine-tuned on unstructured financial text and headlines to predict market sentiment and trends from real-time news streams.",
+    description: "A machine learning project that analyzes product reviews and determines their sentiment from textual data using NLP techniques.",
     role: "ML Engineer",
     year: "2024",
+    tags: [
+      { name: "Machine Learning", variant: "primary" },
+      { name: "NLP", variant: "neutral" }
+    ],
     techStack: [
-      { name: "PyTorch", variant: "primary" },
-      { name: "HuggingFace", variant: "secondary" },
-      { name: "FastAPI", variant: "neutral" }
+      { name: "Python", variant: "primary" },
+      { name: "Scikit-learn", variant: "secondary" },
+      { name: "NLP", variant: "neutral" },
+      { name: "Pandas", variant: "neutral" }
     ],
     githubUrl: "https://github.com/Yamuna-97",
     demoUrl: "#",
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCcqp2HMDc37v8cK6MqTqXM7YDpfPz3QS-U2c76-BEppVCdbZk0pxQP0aiNc8LvQbvtP408ZzQhb2yA9Hn3ug2HVZddfARiDYENhFarpBcUOh5Dyx8_MPFUz3ooWt852PUkB897ecaQwH2JErGUcbQEbCzj5gtL_fNFijwgGXItH05P7foKERk3-v7-6O7_ZvvTz2NfMWiOGm2j-ywFGZlUZl_eFoFekzQWk2TMw1uGIf-Zoe0kwO73Iw",
-    altText: "Neo-brutalist visualization of natural language processing and abstract text blocks in high contrast black, white, and electric indigo."
+    altText: "Product Review Sentiment Analysis natural language processing workflow and text classification."
+  },
+  {
+    id: "fraud-detection",
+    number: "06",
+    title: "UPI Fraud Detection Using Machine Learning",
+    category: "AI/ML",
+    categoryLabel: "Security & ML",
+    description: "A machine learning system developed to identify potentially fraudulent UPI transactions by analyzing transaction patterns and classifying suspicious activity.",
+    role: "ML Security Engineer",
+    year: "2024",
+    tags: [
+      { name: "Classification", variant: "secondary" },
+      { name: "Data Analysis", variant: "neutral" }
+    ],
+    techStack: [
+      { name: "Python", variant: "primary" },
+      { name: "Scikit-learn", variant: "secondary" },
+      { name: "TensorFlow", variant: "neutral" },
+      { name: "NumPy", variant: "neutral" },
+      { name: "Pandas", variant: "neutral" }
+    ],
+    githubUrl: "https://github.com/Yamuna-97",
+    demoUrl: "#",
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD0ZHiZFAIhelHGQ6UnIj8MkGYPJy2XC4oHkZRyIl5R3me8U7XQNT08eDPvWwb519foon9V9heZfSfk8tl83Xpl7-Q6L1RXg1utaAM3BDufhU-7Y04teR7TzG--IICF9q-aLU4H4YIXVUWmcOgLvu6d9vncBFmVPtnnEVK0Ke3pnAdPSKun_1PP9cx-1h-o9dnE7hNso8taIXXtlsn86omomRt5fHj-UPHF83mdlgGwBuMFNM_7i-w3AA",
+    altText: "UPI Fraud Detection system interface with anomaly classification telemetry and high-contrast styling."
   }
 ];
 
