@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Cursor } from '@/components/ui/inverted-cursor';
+import { BrutalistSnowfall } from './components/BrutalistSnowfall';
 import { EarthIntro } from './components/EarthIntro';
 import { TetrisIntro } from './components/TetrisIntro';
 import { Navbar } from './components/Navbar';
@@ -20,6 +21,9 @@ export function App() {
     <div className="min-h-screen bg-surface font-body-md text-on-surface flex flex-col selection:bg-secondary-container selection:text-on-surface w-full overflow-x-hidden">
       {/* Global Inverted Blend Cursor */}
       <Cursor size={60} />
+
+      {/* Slow Neo-Brutalist Snowfall Overlay */}
+      <BrutalistSnowfall />
 
       {/* Stage 1: Neo-Brutalist Earth Intro Animation (waits for Explore click) */}
       {introStage === 'earth' && (
