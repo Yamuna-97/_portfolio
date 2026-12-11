@@ -12,6 +12,13 @@
   }
 }
 
+@media (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+}
+
 /* Custom Neo-Brutalist Dot Grid Texture */
 .bg-dot-grid {
   background-image: radial-gradient(#1b1b23 1.5px, transparent 1.5px);
