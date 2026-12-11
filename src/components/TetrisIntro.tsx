@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import TetrisLoading from './ui/tetris-loader';
+import { InteractiveDotGrid } from './InteractiveDotGrid';
 
 interface TetrisIntroProps {
   duration?: number; // duration in milliseconds before fade out (default: 5000ms)
@@ -66,13 +67,10 @@ export const TetrisIntro: React.FC<TetrisIntroProps> = ({
       className={`fixed inset-0 z-[9999] w-screen h-screen min-h-screen flex flex-col items-center justify-center bg-surface transition-opacity duration-700 ease-out select-none px-4 ${
         isFading ? 'opacity-0 pointer-events-none' : 'opacity-100'
       }`}
-      style={{
-        backgroundImage: 'radial-gradient(circle at 2px 2px, #1b1b23 1px, transparent 0)',
-        backgroundSize: '24px 24px'
-      }}
     >
+      <InteractiveDotGrid spacing={24} dotRadius={1.25} baseAlpha={0.85} />
       {/* Medium Neo-Brutalist Container */}
-      <div className="relative border-[3px] border-on-surface bg-surface-container-lowest p-6 sm:p-7 shadow-[8px_8px_0px_#1b1b23] sm:shadow-[12px_12px_0px_#1b1b23] flex flex-col items-center justify-center w-full max-w-[260px] sm:max-w-[290px] my-auto">
+      <div className="relative z-10 border-[3px] border-on-surface bg-surface-container-lowest p-6 sm:p-7 shadow-[8px_8px_0px_#1b1b23] sm:shadow-[12px_12px_0px_#1b1b23] flex flex-col items-center justify-center w-full max-w-[260px] sm:max-w-[290px] my-auto">
         {/* Medium Centered Tetris Grid */}
         <div className="flex justify-center w-full">
           <TetrisLoading size="md" speed="normal" showLoadingText={false} />

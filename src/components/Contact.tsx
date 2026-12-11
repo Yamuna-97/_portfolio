@@ -1,23 +1,18 @@
 import React from 'react';
 import { ArrowRight, Code2, Briefcase, Mail } from 'lucide-react';
 import { socialLinks } from '../data/portfolioData';
+import { InteractiveDotGrid } from './InteractiveDotGrid';
 
 export const Contact: React.FC = () => {
   return (
     <section id="contact" className="relative w-full py-20 sm:py-28 bg-surface border-t-[3px] border-on-surface overflow-hidden">
-      {/* Dotted Grid Background */}
-      <div 
-        className="absolute inset-0 pointer-events-none opacity-20 z-0" 
-        style={{
-          backgroundImage: 'radial-gradient(circle at center, #1b1b23 1px, transparent 1px)',
-          backgroundSize: '24px 24px'
-        }}
-      />
+      {/* Interactive Dotted Grid Background */}
+      <InteractiveDotGrid spacing={24} dotRadius={1.25} baseAlpha={0.22} />
 
       {/* Oversized Watermark */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden flex items-center justify-center opacity-[0.04] select-none">
-        <span 
-          className="font-display-hero text-on-surface whitespace-nowrap" 
+        <span
+          className="font-display-hero text-on-surface whitespace-nowrap"
           style={{ fontSize: '26vw', lineHeight: 1, transform: 'rotate(-10deg)' }}
         >
           05 / CONTACT
@@ -31,7 +26,7 @@ export const Contact: React.FC = () => {
             04 / CONNECT
           </div>
 
-          <h2 
+          <h2
             className="font-display-hero text-5xl sm:text-7xl lg:text-8xl font-bold text-on-surface uppercase break-words tracking-tighter leading-none mb-6 relative z-10"
             style={{ textShadow: '3px 3px 0px #c7c4d7' }}
           >
@@ -47,17 +42,17 @@ export const Contact: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 w-full mt-6">
           {socialLinks.map((link) => {
             const IconComponent = link.icon === 'code' ? Code2 : link.icon === 'work' ? Briefcase : Mail;
-            const hoverBg = link.variant === 'primary' 
-              ? 'hover:bg-primary hover:text-on-primary' 
-              : link.variant === 'secondary' 
-              ? 'hover:bg-secondary-container' 
-              : 'hover:bg-surface-container-highest';
+            const hoverBg = link.variant === 'primary'
+              ? 'hover:bg-primary hover:text-on-primary'
+              : link.variant === 'secondary'
+                ? 'hover:bg-secondary-container'
+                : 'hover:bg-surface-container-highest';
 
             const badgeBg = link.variant === 'primary'
               ? 'bg-secondary-container text-on-surface group-hover:bg-on-surface group-hover:text-surface'
               : link.variant === 'secondary'
-              ? 'bg-primary text-on-primary'
-              : 'bg-tertiary text-on-tertiary';
+                ? 'bg-primary text-on-primary'
+                : 'bg-tertiary text-on-tertiary';
 
             return (
               <a

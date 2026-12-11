@@ -1,17 +1,12 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
+import { InteractiveDotGrid } from './InteractiveDotGrid';
 
 export const Hero: React.FC = () => {
   return (
     <section className="relative w-full min-h-[85vh] lg:min-h-[820px] flex flex-col justify-center px-4 sm:px-6 lg:px-16 pt-24 pb-20 z-10 overflow-hidden">
-      {/* Background Dot-Grid Micro Texture */}
-      <div 
-        className="absolute inset-0 pointer-events-none opacity-[0.08] z-0" 
-        style={{
-          backgroundImage: 'radial-gradient(#1b1b23 2px, transparent 2px)',
-          backgroundSize: '32px 32px'
-        }}
-      />
+      {/* Interactive Cursor-Reactive Dot-Grid Micro Texture */}
+      <InteractiveDotGrid spacing={32} dotRadius={1.6} baseAlpha={0.14} />
 
       {/* Hero Grid Container */}
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">

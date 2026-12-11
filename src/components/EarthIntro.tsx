@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import RotatingEarth from '@/components/ui/wireframe-dotted-globe';
+import { InteractiveDotGrid } from './InteractiveDotGrid';
 
 interface EarthIntroProps {
   onComplete?: () => void;
@@ -38,15 +39,10 @@ export const EarthIntro: React.FC<EarthIntroProps> = ({ onComplete }) => {
   }, []);
 
   return (
-    <div
-      className="fixed inset-0 z-[9999] w-screen h-screen min-h-screen flex flex-col items-center justify-center bg-surface select-none px-4 overflow-hidden"
-      style={{
-        backgroundImage: 'radial-gradient(circle at 2px 2px, #1b1b23 1px, transparent 0)',
-        backgroundSize: '24px 24px',
-      }}
-    >
+    <div className="fixed inset-0 z-[9999] w-screen h-screen min-h-screen flex flex-col items-center justify-center bg-surface select-none px-4 overflow-hidden">
+      <InteractiveDotGrid spacing={24} dotRadius={1.25} baseAlpha={0.85} />
       <div
-        className={`flex flex-col items-center justify-center gap-6 sm:gap-8 w-full max-w-2xl transition-all duration-500 ease-out ${
+        className={`relative z-10 flex flex-col items-center justify-center gap-6 sm:gap-8 w-full max-w-2xl transition-all duration-500 ease-out ${
           isExiting ? 'opacity-0 scale-95 pointer-events-none' : 'opacity-100 scale-100'
         }`}
       >

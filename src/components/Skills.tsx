@@ -1,5 +1,6 @@
 import React from 'react';
 import { skillCategories } from '../data/portfolioData';
+import { InteractiveDotGrid } from './InteractiveDotGrid';
 
 export const Skills: React.FC = () => {
   const languages = skillCategories.find(c => c.id === 'languages');
@@ -10,14 +11,8 @@ export const Skills: React.FC = () => {
 
   return (
     <section id="skills" className="relative w-full py-20 sm:py-24 bg-surface border-t-[3px] border-on-surface overflow-hidden">
-      {/* Neo-Brutalist Grid Background Texture */}
-      <div 
-        className="absolute inset-0 pointer-events-none opacity-[0.06] z-0" 
-        style={{
-          backgroundImage: 'radial-gradient(circle at 2px 2px, #1b1b23 1px, transparent 0)',
-          backgroundSize: '24px 24px'
-        }}
-      />
+      {/* Interactive Neo-Brutalist Grid Background Texture */}
+      <InteractiveDotGrid spacing={24} dotRadius={1.25} baseAlpha={0.12} />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 w-full relative z-10">
         {/* Header Section */}
